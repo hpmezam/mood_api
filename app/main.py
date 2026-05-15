@@ -57,7 +57,7 @@ app = FastAPI(
 origins = [
     # "http://localhost:4200",
     # "https://skxd8ncd-4200.use2.devtunnels.ms"
-    "http://192.168.0.112:4200",
+    "http://192.168.0.103:4200",
 ]
 
 app.add_middleware(
