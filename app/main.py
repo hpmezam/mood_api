@@ -56,8 +56,8 @@ app = FastAPI(
 
 origins = [
     # "http://localhost:4200",
-    # "https://skxd8ncd-4200.use2.devtunnels.ms"
-    "http://192.168.0.103:4200",
+    "https://mood-web-8yja.vercel.app"
+    # "http://192.168.0.103:4200",
 ]
 
 app.add_middleware(
