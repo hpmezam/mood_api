@@ -56,7 +56,7 @@ app = FastAPI(
 
 origins = [
     # "http://localhost:4200",
-    "https://mood-web-8yja.vercel.app"
+    "https://mood-web-iota.vercel.app"
     # "http://192.168.0.103:4200",
 ]
 
